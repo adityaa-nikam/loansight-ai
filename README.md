@@ -1,6 +1,6 @@
 <div align="center">
 
-# LoanSight AI
+# LoanSight AIc
 
 ### Underwriting Intelligence Platform
 
