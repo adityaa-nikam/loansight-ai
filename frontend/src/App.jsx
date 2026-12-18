@@ -8,6 +8,7 @@ import { LanguageProvider } from './context/LanguageContext';
 import CommandPalette from './components/common/CommandPalette';
 
 import InitialSiteLoader from './components/common/InitialSiteLoader';
+import VoiceCopilotOrb from './components/common/VoiceCopilotOrb';
 
 function CommandPaletteWrapper() {
   const [cmdOpen, setCmdOpen] = useState(false);
@@ -28,6 +29,7 @@ function CommandPaletteWrapper() {
       <InitialSiteLoader />
       <AppRoutes />
       <CommandPalette isOpen={cmdOpen} onClose={() => setCmdOpen(false)} />
+      <VoiceCopilotOrb />
     </>
   );
 }
